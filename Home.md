@@ -28,4 +28,6 @@ $ curl -X GET ${API_ENDPOINT}/invoice/${INVOICE_ID} -i
 ```
 
 ## 参考文献
+[goのパッケージ構成](https://medium.com/@timakin/go%E3%81%AE%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E6%A7%8B%E6%88%90%E3%81%AE%E5%A4%B1%E6%95%97%E9%81%8D%E6%AD%B4%E3%81%A8%E7%8F%BE%E7%8A%B6%E7%A2%BA%E8%AA%8D-fc6a4369337)
 [GithubActions->GAEまでの手順](https://bambootuna.com/vue/341/)
+[VueでのPay.JP使用法](https://qiita.com/po3rin/items/9638eab0a6a70faca86e)
