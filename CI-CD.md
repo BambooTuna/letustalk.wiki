@@ -5,7 +5,7 @@ bashの簡易テンプレートエンジンを使用
 1. プラーベート環境変数を書き込んだファイルをエンコード
 `$ base64 -i .env`
 
-2. エンコード後の文字列をKey=SECRET_ENVでGithubActionsにセット
+2. エンコード後の文字列をKey=`SecretEnv`でGithubActionsにセット
 https://github.com/BambooTuna/letustalk/settings/secrets
 
 
