@@ -44,3 +44,4 @@ $ curl -X POST ${API_ENDPOINT}/schedule/:scheduleId/reserve
 - [GithubActions->GAEまでの手順](https://bambootuna.com/vue/341/)
 - [VueでのPay.JP使用法](https://qiita.com/po3rin/items/9638eab0a6a70faca86e)
 - [JSのテンプレートエンジン](https://dev.to/mungell/google-cloud-app-engine-environment-variables-5990)
+- [Swaggerアノテーションの書き方](https://qiita.com/pei0804/items/3a0b481d1e47e5a72078)
